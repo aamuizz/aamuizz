@@ -1,19 +1,59 @@
-<h3 align="justify">I am a Computer Science graduate with expertise in Software Development. Currently, I'm working as a Full Stack Software Developer at HCR International
-</h3> 
+<h1 align="center">Hi, I'm Abdul Muizz 👋</h1>
+<h3 align="center">Full-Stack Developer · Web, Mobile & Cloud</h3>
 
+<p align="center">
+  <a href="https://www.abdulmuizz.com/"><img src="https://img.shields.io/badge/Portfolio-abdulmuizz.com-0e75b6?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/abdulmuizz/"><img src="https://img.shields.io/badge/LinkedIn-abdulmuizz-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:contact@abdulmuizz.com"><img src="https://img.shields.io/badge/Email-contact%40abdulmuizz.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aamuizz&label=Profile%20views&color=0e75b6&style=flat" alt="aamuizz" /> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aamuizz&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aamuizz&" alt="aamuizz" /></p>
+I'm a full-stack developer who turns ambitious ideas into reliable, production-grade software — from clinical-grade healthcare platforms to consumer apps used by thousands.
 
+- 💼 **Full-Stack Software Engineer at [HCR International](https://www.linkedin.com/company/hcr-international/)**, building [Heliosvera](https://heliosvera.com/) — an enterprise assurance platform for clinical-grade AI validation in healthcare
+- 🧑‍💻 **7+ years** across the stack: backend architecture, polished frontends, and mobile apps shipped to production
+- 🌍 **25+ freelance projects** delivered end-to-end for clients in 6 countries
+- 📱 **2 personal apps** with **10,000+ downloads** on Google Play (4.2/5 rating)
+- 🤝 Available for remote collaboration — [book a call](https://mentoga.com/abdulmuizz) or [get a project estimate](https://www.abdulmuizz.com/)
 
-## Languages and Tools
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
- <br/> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original-wordmark.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## 🛠️ Tech Stack
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,nodejs,nestjs,express,graphql,postgres,mysql,mongodb,firebase,aws,docker,git,githubactions&perline=10" alt="Tech stack" />
+</p>
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
+- **Languages:** JavaScript · TypeScript
+- **Frontend:** React · Next.js · HTML · CSS · Tailwind CSS
+- **Mobile:** React Native · Expo
+- **Backend & APIs:** Node.js · NestJS · Express · GraphQL · REST
+- **Databases:** PostgreSQL · MySQL · MongoDB · Firebase
+- **Cloud & DevOps:** AWS (Lambda · S3 · ECS · ECR · Elastic Beanstalk · Amplify) · Docker · Git · GitHub Actions · CI/CD
 
+## 🚀 Featured Work
 
-<br/>
+| Project | What it is |
+| --- | --- |
+| [**Heliosvera**](https://heliosvera.com/) | Enterprise assurance platform that helps healthcare organisations evaluate and credential medical AI agents before they enter clinical workflows |
+| [**DocSelect**](https://www.docselect.co.uk/) | Healthcare app for booking appointments, accessing medical records, and managing health |
+| [**Swipefox**](https://swipefox.com/) | Recruiter app for nurses and allied health professionals to find jobs matching lifestyle and pay |
+| [**SkillGigs**](https://skillgigs.com/) | AI-based talent marketplace matching healthcare and digital professionals with businesses |
+| [**Miindset**](https://app.miindset.com/) | AI-powered mental health support platform with personalized care resources |
+| [**Comsats (CU)**](https://play.google.com/store/apps/details?id=com.comsatsuniversal.comsatsuniversal) | University portal app — 10,000+ downloads, 4.2/5 rating |
+| [**Triple S Car Services**](https://play.google.com/store/apps/details?id=com.amtechnology.carworkshop) | Book nearby car workshops, track mileage, and get maintenance reminders |
+| [**AuditorJS**](https://www.youtube.com/watch?v=ifq0qu5ss5g) | Web-based text editor with a multi-document workspace and voice-driven, hands-free writing |
+| [**@amuizz/read-more-text**](https://www.npmjs.com/package/@amuizz/read-more-text) | Lightweight open-source React Native library for inline read-more text expansion |
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=aamuizz&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="center">
+  <em><b>I love connecting with different people</b> — if you want to say hi, reach out at <a href="https://www.abdulmuizz.com/">abdulmuizz.com</a>! 🙂</em>
+</p>
